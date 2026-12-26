@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Mujahid AI</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="layout">
+ <aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">M</div><div><b>Mujahid AI</b><small>Your personal assistant</small></div></div>
+  <button class="primary wide" id="newChat">＋ नई चैट</button>
+  <p class="label">TOOLS & COMMANDS</p>
+  <button class="tool" data-cmd="/help">⌘ <span>/help</span><small>Commands</small></button>
+  <button class="tool" data-cmd="/study ">📚 <span>/study</span><small>Study helper</small></button>
+  <button class="tool" data-cmd="/code ">⌨ <span>/code</span><small>Coding</small></button>
+  <button class="tool" data-cmd="/translate ">🌐 <span>/translate</span><small>Translate</small></button>
+  <button class="tool" data-cmd="/summarize ">📝 <span>/summarize</span><small>Summary</small></button>
+  <button class="tool" data-cmd="/quiz">❓ <span>/quiz</span><small>MCQ Quiz</small></button>
+  <button class="tool" id="openImages">🎨 <span>Image Generator</span><small>Create pictures</small></button>
+  <button class="tool" data-cmd="/time">◷ <span>/time</span><small>Time</small></button>
+  <button class="tool" data-cmd="/date">▦ <span>/date</span><small>Date</small></button>
+  <button class="tool" data-cmd="/clear">⌫ <span>/clear</span><small>Clear chat</small></button>
+  <div class="sidefoot"><i></i><span id="status">Checking status…</span></div>
+ </aside>
+ <main class="main">
+  <header><button class="menu" id="menu">☰</button><div><b>Mujahid AI</b><small>Hindi + English · Free demo</small></div><button class="outline" id="clear">New chat</button></header>
+  <section class="chat" id="chat">
+   <div class="welcome" id="welcome">
+    <div class="spark">✦</div><h1>नमस्ते! मैं Mujahid AI हूँ।</h1><p>आज मैं आपकी किस तरह मदद कर सकता हूँ?</p>
+    <div class="cards">
+     <button data-prompt="कक्षा 10 विज्ञान में प्रकाश संश्लेषण समझाओ">📚 <b>पढ़ाई में मदद</b><small>Science और Maths समझें</small></button>
+     <button data-prompt="मुझे 5 सामान्य ज्ञान के MCQ दो">❓ <b>MCQ Quiz</b><small>प्रश्नों से अभ्यास करें</small></button>
+     <button data-prompt="एक साधारण HTML वेबसाइट का code लिखो">⌨ <b>Coding Assistant</b><small>कोड सीखें</small></button>
+     <button data-prompt="जल संरक्षण पर छोटा निबंध लिखो">✍ <b>Writing Helper</b><small>नोट्स और निबंध</small></button>
+     <button id="welcomeImages">🎨 <b>Image Generator</b><small>Text से तस्वीर बनाएँ</small></button>
+    </div>
+   </div>
+  </section>
+  <div class="composer-wrap">
+   <div class="hint">Try <code>/help</code> <code>/study</code> <code>/quiz</code> <code>/code</code></div>
+   <form id="form" class="composer"><textarea id="input" rows="1" placeholder="Mujahid AI से कुछ भी पूछें…" aria-label="Message"></textarea><button type="button" id="voice" class="icon" title="Voice typing">🎙</button><button class="send" id="send" type="submit">➤</button></form>
+   <div class="fine">Demo mode may not generate AI answers until a provider is connected. Verify important information.</div>
+  </div>
+ </main>
+</div>
+<script src="/app.js"></script>
+</body></html>
